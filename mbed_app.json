@@ -1,0 +1,25 @@
+{
+    "config": {
+        "wifi-ssid": {
+            "help": "WiFi SSID",
+            "value": "\"bananacloset\""
+        },
+        "wifi-password": {
+            "help": "WiFi Password", 
+            "value": "\"joliverloafini\""
+        }
+    },
+    "target_overrides": {
+        "*": {
+            "platform.stdio-baud-rate": 115200,
+            "lwip.tcp-enabled": true,
+            "lwip.socket-max": 8,
+            "lwip.tcp-socket-max": 4
+        },
+        "DISCO_L475VG_IOT01A": {
+            "target.network-default-interface-type": "WIFI",
+            "target.features_add": ["LWIP"],
+            "ism43362.provide-default": true
+        }
+    }
+} 

@@ -1,0 +1,39 @@
+# Mbed OS build artifacts
+BUILD/
+.build/
+*.bin
+*.hex
+*.elf
+*.map
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Mbed CLI
+.mbed
+mbed_settings.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Visual Studio Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
